@@ -1,7 +1,7 @@
 ## Mohammad Sooban
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-12143A?style=for-the-badge)](https://www.linkedin.com/in/mohammad-sooban/)
-[![Edgec](https://img.shields.io/badge/EDGEC-12143A?style=for-the-badge)](EDGEC_WEBSITE_URL)
+[![Edgec](https://img.shields.io/badge/EDGEC-B4B9FF?style=for-the-badge)](https://edgec.io/)
 ![Profile views](https://komarev.com/ghpvc/?username=hungrybugbug&style=for-the-badge&color=B4B9FF&label=PROFILE+VIEWERS)
 
 ### About Me
