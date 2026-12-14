@@ -9,4 +9,4 @@ I'm an AI/ML Engineer at Edgec in Lahore and a 2026 BS graduate of FAST-NUCES. I
 #### Book Recommendations
 I am currently reading: *1984, George Orwell*
 
-<img src="https://bookeve.pk/product/1984-by-george-orwell/?srsltid=AY6E96084YcrCq2jWz0lTnNtGQ123HO1FOQyjJH8IJbZ91Qmbt3W4y_A" height="120">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEW4HzHi1JjigA94nxoHcMM_yV-U1Ozr68iTdMcHFumQ&s=10" height="120">
